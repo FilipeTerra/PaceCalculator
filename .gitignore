@@ -1,27 +1,12 @@
-# Build output
+# Build
 bin/
 obj/
-out/
 
-# .NET
-*.user
-*.suo
-project.lock.json
+# Visual Studio / Rider
 .vs/
-
-# Rider / VS Code
 .idea/
-.vscode/
+*.user
 
-# Test results
-TestResults/
+# Resultados de teste
 [Tt]est[Rr]esults/
 *.trx
-*.coverage
-coverage*.json
-coverage*.xml
-coverage*.info
-
-# OS
-.DS_Store
-Thumbs.db

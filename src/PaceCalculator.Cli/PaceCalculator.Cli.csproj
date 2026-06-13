@@ -5,12 +5,11 @@
     <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <RootNamespace>PromptTemplate.Cli</RootNamespace>
-    <AssemblyName>PromptTemplate.Cli</AssemblyName>
+    <RootNamespace>PaceCalculator.Cli</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PromptTemplate\PromptTemplate.csproj" />
+    <ProjectReference Include="..\PaceCalculator\PaceCalculator.csproj" />
   </ItemGroup>
 
 </Project>

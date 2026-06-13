@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\PromptTemplate\PromptTemplate.csproj" />
+    <ProjectReference Include="..\..\src\PaceCalculator\PaceCalculator.csproj" />
   </ItemGroup>
 
 </Project>
